@@ -933,7 +933,7 @@ PlacePreferenceGroup:
         type: string
       minItems: 1
       nullable: false
-      example: WINDOW
+      example: ['WINDOW']
 PlacePreSelection:
   type: object
   additionalProperties: false
