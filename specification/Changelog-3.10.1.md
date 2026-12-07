@@ -1,7 +1,8 @@
 # Changelog v3.10.1
 
 Patch release on top of v3.10.0. It adds optional properties (`Fulfillment.billingReferences`,
-`status` in the trip specification request, `refundPaymentBreakdown` and `usedPaymentMethods`),
+`status` in the trip specification request, `refundPaymentBreakdown`, `usedPaymentMethods` and the
+rendering preferences on the fulfillment endpoints), deprecates the booking-level rendering fields,
 documents the 409 responses servers could already return, and contains **one correction that
 changes the wire format of v3.10.0**: `BookedOffer.exchangedBookedOfferRefs` is now an array
 (see *Changes*).
@@ -34,6 +35,19 @@ changes the wire format of v3.10.0**: `BookedOffer.exchangedBookedOfferRefs` is 
   [#1515](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1515),
   [#1595](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1595),
   [#1597](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1597))
+
+- **Rendering preferences on the fulfillment endpoints** — `issuingLanguage`,
+  `preferredFulfillmentMedia` and `requestedFulfillmentType` are optional on
+  `POST /bookings/{bookingId}/fulfillments` and `PATCH /bookings/{bookingId}/fulfillments`, and
+  query parameters on `GET /fulfillments/{fulfillmentId}` for providers that generate the document
+  lazily. They apply to that call only and are never stored on the booking; a value given on the
+  fulfillment call takes precedence over the booking-level field. The booking-level
+  `requestedFulfillmentType` and `preferredFulfillmentMedia` on the booking request, the booking
+  patch request and the exchange operation patch request are **deprecated** and will be removed in
+  4.0.0. Backport of the change already present in v3.8.1, v3.9, v3.11 and master
+  ([#1555](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1555),
+  [#1556](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1556),
+  [#1561](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1561))
 
 ## Changes
 
