@@ -1058,7 +1058,7 @@ PostalAddress:
         contained in the street field.
       type: string
       nullable: true
-      example: 7
+      example: "7"
 Price:
   type: object
   additionalProperties: false
@@ -1870,7 +1870,7 @@ Warning:
       type: string
       format: uri
       nullable: true
-      example: offers/offer1234
+      example: https://example.com/offers/offer1234
 WarningCollection:
   type: object
   additionalProperties: false
