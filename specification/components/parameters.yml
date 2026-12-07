@@ -61,3 +61,38 @@ page:
   description: can be used for pagination
   schema:
     type: string
+issuingLanguage:
+  name: issuingLanguage
+  in: query
+  description: |
+    The desired issuing language (ISO-639-1 language code) for the document(s) produced by this call.
+    Relevant for providers that generate the fulfillment lazily when this endpoint is called. It does not
+    change the language of the response text, which follows the Accept-Language header. If not provided or
+    not available, the language defaults to (one of) the language(s) of the issuing country.
+  required: false
+  schema:
+    type: string
+preferredFulfillmentMedia:
+  name: preferredFulfillmentMedia
+  in: query
+  description: |
+    Preferred media type for the document(s) produced by this call. Relevant for providers that generate
+    the fulfillment lazily when this endpoint is called. Applies to this call only and does not persist any
+    booking state.
+    If the deprecated booking-level `preferredFulfillmentMedia` is also set, the value given here takes
+    precedence for this call.
+  required: false
+  schema:
+    $ref: ../schemas/fulfillment.yml#/FulfillmentMediaType
+requestedFulfillmentType:
+  name: requestedFulfillmentType
+  in: query
+  description: |
+    The requested fulfillment type (e.g. paper or e-ticket) for the document(s) produced by this call.
+    Relevant for providers that generate the fulfillment lazily when this endpoint is called. Applies to
+    this call only and does not persist any booking state.
+    If the deprecated booking-level `requestedFulfillmentType` is also set, the value given here takes
+    precedence for this call.
+  required: false
+  schema:
+    $ref: ../schemas/fulfillment.yml#/FulfillmentType
