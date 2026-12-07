@@ -1,7 +1,17 @@
 # Changelog v3.10.1
 
-Patch release on top of v3.10.0. No change to the wire format; the 409 responses only
-document what servers could already return.
+Patch release on top of v3.10.0. The only change to the wire format is one additional
+optional property (`Fulfillment.billingReferences`); the 409 responses only document what
+servers could already return.
+
+## Additions
+
+- **`Fulfillment.billingReferences`** — optional array of `BillingReferences` (`accountingRef`,
+  `price`) carrying the fare billing information for the Fare Approach. Backport of
+  [#1541](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1541) /
+  [#1545](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1545), already present in
+  v3.7.2, v3.8.1, v3.9 and v3.11. The schema is named `BillingReferences` as in v3.11; v3.7.2 to
+  v3.9 call it `BillingReference`. Only the schema name differs, not the JSON.
 
 ## Fixes
 
