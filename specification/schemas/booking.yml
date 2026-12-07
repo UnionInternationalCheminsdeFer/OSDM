@@ -706,6 +706,7 @@ BookingPatchRequest:
       description: |
         DEPRECATED — will be removed in 4.0.0. Express the fulfillment type where the document is produced:
         on POST/PATCH /bookings/{bookingId}/fulfillments, or as a query parameter on GET /fulfillments/{fulfillmentId}.
+        A value given on the fulfillment call takes precedence over this field.
       allOf:
       - $ref: ./fulfillment.yml#/FulfillmentType
     preferredFulfillmentMedia:
@@ -713,6 +714,7 @@ BookingPatchRequest:
       description: |
         DEPRECATED — will be removed in 4.0.0. Express the preferred media where the document is produced:
         on POST/PATCH /bookings/{bookingId}/fulfillments, or as a query parameter on GET /fulfillments/{fulfillmentId}.
+        A value given on the fulfillment call takes precedence over this field.
       allOf:
       - $ref: ./fulfillment.yml#/FulfillmentMediaType
     usedPaymentMethods:
@@ -751,6 +753,7 @@ BookingRequest:
       description: |
         DEPRECATED — will be removed in 4.0.0. Instead, express the fulfillment type where the document is produced:
         on POST/PATCH /bookings/{bookingId}/fulfillments, or as a query parameter on GET /fulfillments/{fulfillmentId}.
+        A value given on the fulfillment call takes precedence over this field.
       allOf:
       - $ref: ./fulfillment.yml#/FulfillmentType
     preferredFulfillmentMedia:
@@ -758,6 +761,7 @@ BookingRequest:
       description: |
         DEPRECATED — will be removed in 4.0.0. Instead, express the preferred media where the document is produced:
         on POST/PATCH /bookings/{bookingId}/fulfillments, or as a query parameter on GET /fulfillments/{fulfillmentId}.
+        A value given on the fulfillment call takes precedence over this field.
       allOf:
       - $ref: ./fulfillment.yml#/FulfillmentMediaType
     embed:
