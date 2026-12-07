@@ -5814,6 +5814,14 @@ components:
           $ref: '#/components/schemas/TripCoverage'
         inboundTripCoverage:
           $ref: '#/components/schemas/TripCoverage'
+        crossSellTags:
+          description: |
+            Copied from the booked offer part. List of tags (and their type) linking this part to other, distinct offers
+            combined for commercial reasons. Informative only: it does not restrict which parts can be combined.
+          type: array
+          items:
+            type: string
+          nullable: true
         summaryProductId:
           type: string
           description: |
@@ -6008,6 +6016,16 @@ components:
             List of tags (and their type) that allow identifying sets of compatible offers when booking a return trip
             involving return-specific fares. All returnTags must be present in the counterpart offer to allow combination
             If no tag is provided, there is no return constraint on this specific offer.
+          type: array
+          items:
+            type: string
+          nullable: true
+        crossSellTags:
+          description: |
+            List of tags (and their type) set by the retailer to link this offer part to other, distinct offers combined for
+            commercial reasons rather than trip topology (e.g. an insurance covering a mobility offer, or a pass reducing another offer).
+            Informative only: it does not restrict which offers can be combined. Not to be confused with combinationTags
+            (product-level combination rules), tripTags and returnTags (trip-level compatibility) or offerTag (search restriction).
           type: array
           items:
             type: string
