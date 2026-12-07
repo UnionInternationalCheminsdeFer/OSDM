@@ -1,8 +1,8 @@
 # Changelog v3.10.1
 
-Patch release on top of v3.10.0. The only change to the wire format is one additional
-optional property (`Fulfillment.billingReferences`); the 409 responses only document what
-servers could already return.
+Patch release on top of v3.10.0. The only changes to the wire format are additional
+optional properties (`Fulfillment.billingReferences` and `status` in the trip specification
+request); the 409 responses only document what servers could already return.
 
 ## Additions
 
@@ -12,6 +12,15 @@ servers could already return.
   [#1545](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1545), already present in
   v3.7.2, v3.8.1, v3.9 and v3.11. The schema is named `BillingReferences` as in v3.11; v3.7.2 to
   v3.9 call it `BillingReference`. Only the schema name differs, not the JSON.
+
+- **`status` in the trip specification request** — optional `status` (`StopCallStatus`) on the
+  `AlightSpecification`, `BoardSpecification` and `IntermediateSpecification` types of the trip
+  specification request. Backport of the change already present in v3.6.4, v3.8.1, v3.9, v3.11
+  and master
+  ([#1557](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1557),
+  [#1590](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1590),
+  [#1558](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1558),
+  [#1614](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1614))
 
 ## Fixes
 
