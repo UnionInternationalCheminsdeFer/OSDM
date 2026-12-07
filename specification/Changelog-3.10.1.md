@@ -1,9 +1,10 @@
 # Changelog v3.10.1
 
-Patch release on top of v3.10.0. The only changes to the wire format are additional
-optional properties (`Fulfillment.billingReferences`, `status` in the trip specification
-request, `refundPaymentBreakdown` and `usedPaymentMethods`); the 409 responses only document
-what servers could already return.
+Patch release on top of v3.10.0. It adds optional properties (`Fulfillment.billingReferences`,
+`status` in the trip specification request, `refundPaymentBreakdown` and `usedPaymentMethods`),
+documents the 409 responses servers could already return, and contains **one correction that
+changes the wire format of v3.10.0**: `BookedOffer.exchangedBookedOfferRefs` is now an array
+(see *Changes*).
 
 ## Additions
 
@@ -33,6 +34,16 @@ what servers could already return.
   [#1515](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1515),
   [#1595](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1595),
   [#1597](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1597))
+
+## Changes
+
+- **`BookedOffer.exchangedBookedOfferRefs` is now an array** — **breaking compared with v3.10.0.**
+  v3.10.0 published the property as a single `ExchangedBookedOfferRefs` object. Every other line
+  (v3.8.1, v3.9, v3.11 and later) defines it as an array of `ExchangedBookedOfferRefs`, so the
+  single-object form was an error in v3.10.0 and is corrected here. A client that reads the
+  property as an object must read a list instead. `ExchangedBookedOfferRefs` also gets the
+  missing `type: object`; its fields are unchanged
+  ([#1437](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1437))
 
 ## Fixes
 
