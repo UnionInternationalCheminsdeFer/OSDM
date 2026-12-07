@@ -21,13 +21,13 @@ Alight:
         planned timetable.
       type: string
       nullable: true
-      example: 3
+      example: "3"
     estimatedStopPointName:
       description: |
         Name of the bay/quay/terminal where to board the vehicle. As to the latest realtime status.
       type: string
       nullable: true
-      example: 8
+      example: "8"
     serviceArrival:
       $ref: ../_common.yml#/ServiceTime
     status:
@@ -74,13 +74,13 @@ Board:
         planned timetable.
       type: string
       nullable: true
-      example: 3
+      example: "3"
     estimatedStopPointName:
       description: |
         Name of the bay/quay/terminal where to board the vehicle. As to the latest realtime status.
       type: string
       nullable: true
-      example: 8
+      example: "8"
     serviceDeparture:
       $ref: ../_common.yml#/ServiceTime
     status:
@@ -196,13 +196,13 @@ Intermediate:
         planned timetable.
       type: string
       nullable: true
-      example: 3
+      example: "3"
     estimatedStopPointName:
       description: |
         Name of the bay/quay/terminal where to board the vehicle. As to the latest realtime status.
       type: string
       nullable: true
-      example: 8
+      example: "8"
     serviceArrival:
       $ref: ../_common.yml#/ServiceTime
     serviceDeparture:
@@ -631,7 +631,7 @@ TripMobilityFilter:
       type: string
       format: duration
       nullable: true
-      example: 0S
+      example: PT0S
     minimalTransferTime:
       type: string
       format: duration
