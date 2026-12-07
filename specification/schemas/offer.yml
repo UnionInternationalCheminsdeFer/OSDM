@@ -105,6 +105,15 @@ AbstractOfferPart:
       items:
         type: string
       nullable: true
+    crossSellTags:
+      description: |
+        List of tags (and their type) set by the retailer to link this offer part to other, distinct offers combined for
+        commercial reasons rather than trip topology.
+        Informative only: it does not restrict which offers can be combined.
+      type: array
+      items:
+        type: string
+      nullable: true
     offerTag:
       $ref: '#/OfferTag'
     requestedInformation:
