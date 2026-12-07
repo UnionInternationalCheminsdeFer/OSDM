@@ -65,6 +65,14 @@ AbstractBookingPart:
       $ref: ./trip.yml#/TripCoverage
     inboundTripCoverage:
       $ref: ./trip.yml#/TripCoverage
+    crossSellTags:
+      description: |
+        Copied from the booked offer part. List of tags (and their type) linking this part to other, distinct offers
+        combined for commercial reasons. Informative only: it does not restrict which parts can be combined.
+      type: array
+      items:
+        type: string
+      nullable: true
     summaryProductId:
       type: string
       description: |
