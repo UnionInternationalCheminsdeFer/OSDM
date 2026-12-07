@@ -1,8 +1,9 @@
 # Changelog v3.10.1
 
 Patch release on top of v3.10.0. The only changes to the wire format are additional
-optional properties (`Fulfillment.billingReferences` and `status` in the trip specification
-request); the 409 responses only document what servers could already return.
+optional properties (`Fulfillment.billingReferences`, `status` in the trip specification
+request, `refundPaymentBreakdown` and `usedPaymentMethods`); the 409 responses only document
+what servers could already return.
 
 ## Additions
 
@@ -21,6 +22,17 @@ request); the 409 responses only document what servers could already return.
   [#1590](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1590),
   [#1558](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1558),
   [#1614](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1614))
+
+- **`refundPaymentBreakdown`** — split reimbursements can now be expressed: an array of the new
+  `RefundPaymentBreakdownItem` (`type`, `refundableAmount`, `voucherInformation`) on
+  `RefundOffer`, `ExchangeOffer` and `ExchangeOperation`, plus `usedPaymentMethods` on
+  `ExchangeOperationPatchRequest` to settle an exchange surcharge. For example, part of a
+  refund is re-credited to a voucher and the rest returned to the original payment mean.
+  Backport of the change already present in v3.8.1, v3.9, v3.11 and master
+  ([#1369](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1369),
+  [#1515](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1515),
+  [#1595](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1595),
+  [#1597](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1597))
 
 ## Fixes
 
