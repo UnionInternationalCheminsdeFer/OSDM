@@ -679,18 +679,18 @@ LocalSecurityData:
   discriminator:
     propertyName: securityType
     mapping:
-      'DOSIPAS': '#/DosipasLevel2Security'
+      'DOSIPAS': '#/DoubleSignedPassLevel2Security'
   properties:
     securityType:
       type: string
 
-DosipasLevel2Security:
+DoubleSignedPassLevel2Security:
   allOf:
     - $ref: '#/LocalSecurityData'
     - type: object
       additionalProperties: false
       description: |
-        information on the local DOSIPAS security to be included in the barcode data of the provider
+        Information on the local Double Signed Pass security to be included in the barcode data of the provider
       required:
         - level2KeyAlgorithm  
         - level2SignatureAlgorithm
@@ -705,7 +705,6 @@ DosipasLevel2Security:
        level2PublicKey:
          type: string
          format: binary
-  
         
 SecurityElementFormat:
   type: string
