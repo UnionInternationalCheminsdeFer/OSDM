@@ -25,8 +25,6 @@ AbstractBookingPart:
       type: string
       nullable: true
     createdOn:
-      description: |
-        Validity of offer towards passenger
       type: string
       format: date-time
       nullable: false
@@ -40,6 +38,8 @@ AbstractBookingPart:
       format: date-time
       nullable: false
     validFrom:
+      description: |
+        Validity of offer towards passenger
       type: string
       format: date-time
       nullable: false
