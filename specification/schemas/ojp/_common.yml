@@ -63,7 +63,7 @@ Address:
           contained in the street field.
         type: string
         nullable: true
-        example: 7
+        example: "7"
 AddressRef:
   description: |
     Reference to an Address.
