@@ -566,7 +566,7 @@ FulfillmentPatchRequest:
       allOf:
       - $ref: '#/FulfillmentType'
     localSecurityData:
-      decription: |- 
+      description: |- 
         local (e.g. retailer app) generated security data to be included in the fulfillment.
       type: array
       items:
@@ -598,7 +598,7 @@ FulfillmentPostRequest:
       allOf:
       - $ref: '#/FulfillmentType'
     localSecurityData:
-      decription: |- 
+      description: |- 
         local (e.g. retailer app) generated security data to be included in the fulfillment.    
       type: array
       items:
