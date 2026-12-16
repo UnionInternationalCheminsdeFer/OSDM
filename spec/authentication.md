@@ -116,7 +116,7 @@ To obtain the actual JW access token required to authenticate the functional OSD
 
 The `<JWT>` means the JW identity token which has been described above.
 
-The provider should set the **expires_in** attribute of the response, so that the consumer does not need to parse the token content.
+The provider _must_ set the **expires_in** attribute of the response, so that the consumer does not need to parse the token content.
 
 Consumers should cache the access token in order to avoid overloading the provider's login server, using the value from the expires_in attribute to invalidate cache entries.
 
