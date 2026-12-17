@@ -702,6 +702,19 @@ LocalSecurityData:
     securityType:
       type: string
 
+DocumentElementRef:
+  description: |-
+     reference to the element in a document, e.g. the mobile ticket data part representing the barcode inthe html ticket data. 
+  type: object
+  additionalProperties: false
+  properties:
+     fulfillmentDocumentRef:
+       description: Fulfillment document ID
+       type: string
+     element:
+        type: string
+        example: "myBarcode.png"      
+
 DoubleSignedPassLevel2Security:
   allOf:
     - $ref: '#/LocalSecurityData'
@@ -714,11 +727,8 @@ DoubleSignedPassLevel2Security:
         - level2SignatureAlgorithm
         - level2PublicKey
       properties:  
-       ticketElementRef:
-         description: |-
-           reference to the element in the mobile ticket data representing the barcode. This is mandatory in case more than one barcode is included.
-         type: string
-         example: "myBarcode.png"
+       documentElementRef:
+         $ref: '#/DocumentElementRef'
        level2KeyAlgorithm:
          type: string
          pattern: "^([0-1](\\.[0-3]?[0-9])?|2(\\.(0|[1-9][0-9]*))?)(\\.(0|[1-9][0-9]*))*$"
