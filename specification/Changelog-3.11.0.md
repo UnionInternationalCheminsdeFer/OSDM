@@ -14,6 +14,9 @@ for the complete list of commits.
 - **`tripTags`, `returnTags`, `offerTag` on booking parts** — offer tags carried through to booking parts ([#1620](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1620))
 - **Additional types for `exchangedBookedOfferRefs`** ([#1624](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1624))
 - **`status` in trip specification request** ([#1614](https://github.com/UnionInternationalCheminsdeFer/OSDM/pull/1614))
+- **`BookingSearchResult`: new property `createdOn`** ([#1714](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1714))
+- **`BookedOfferSummary`: new properties `tripSummaryRef`, `inboundTripSummaryRef`** ([#1715](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1715))
+- **`BookingPartSummary`: new properties `createdOn`, `bookingPartCode`** ([#1716](https://github.com/UnionInternationalCheminsdeFer/OSDM/issues/1716))
 
 ## Changes and deprecations
 
