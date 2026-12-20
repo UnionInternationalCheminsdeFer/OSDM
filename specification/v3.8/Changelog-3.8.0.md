@@ -20,7 +20,10 @@
 * `AbstractBookingPart`: property `appliedReductions` deprecated
  `AfterSalesConditionsLink`: new property `isProviderFee`, property `products` changed minItems constraint to 0
 * `Address`: new property `nameTranslations`
+* `BookedOfferSummary`: new properties `tripSummaryRef`, `inboundTripSummaryRef` (#1715)
 * `Booking`: property `fulfillmentDocuments` added
+* `BookingPartSummary`: new properties `createdOn`, `bookingPartCode` (#1716)
+* `BookingSearchResult`: new property `createdOn` (#1714)
 * `CardReference`: new properties `chipCardContentFormat`, `chipCardContent`
 * `CompanyDetail`: new property `contact`
 * `Condition`: new property `descriptionTranslations`
