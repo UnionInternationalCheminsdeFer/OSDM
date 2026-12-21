@@ -233,6 +233,7 @@ all implementations:
 | Reservation         | `PLACE_PROPERTY_NOT_RESPECTED`     <a name="PLACE_PROPERTY_NOT_RESPECTED">    | Place property not respected                                                     |
 | Offers              | `OFFER_NO_RESULTS`                 <a name="OFFER_NO_RESULTS">   | The trip search did not return any result                                        |
 | Offers              | `RETURN_OFFER_LIST_TRUNCATED`      <a name="RETURN_OFFER_LIST_TRUNCATED">   | The offer search for return offers could not return all requested combinations   |
+| Offers              | `RESERVATIONS_NOT_OFFERED`         <a name="RESERVATIONS_NOT_OFFERED"> | Reservations are permanently not offered for this vehicle. Passengers may occupy any available place. |
 | Trips               | `FULLY_BOOKED`                     <a name="FULLY_BOOKED">    | The trip is fully booked                                                         |
 | Trips/Offers        | `BOOKING_NOT_YET_OPEN`             <a name="BOOKING_NOT_YET_OPEN">   | Booking of the requested products is not yet open                                |
 | Trips/Offers        | `BOOKING_ALREADY_CLOSED`           <a name="BOOKING_ALREADY_CLOSED">   | Booking of the requested products is already closed                              |
