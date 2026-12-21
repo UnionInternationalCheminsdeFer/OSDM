@@ -21,3 +21,10 @@ properties:
     $ref: ./BookingPartStatus.yml
   type:
     $ref: ./BookingPartType.yml
+  createdOn:
+    type: string
+    format: date-time
+    description: Date and time of the creation of the booking part.
+  bookingPartCode:
+    type: string
+    description: The unique booking code for the part in the provider system.

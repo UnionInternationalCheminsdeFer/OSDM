@@ -47,3 +47,7 @@ properties:
     items:
       $ref: ./BookedOfferSummary.yml
     minItems: 1
+  createdOn:
+    type: string
+    description: Date and time of the creation of the booking.
+    format: date-time
