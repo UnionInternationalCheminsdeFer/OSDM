@@ -1170,6 +1170,12 @@ Problem:
       items:
         $ref: '#/AlternativeSystemProposal'
       minItems: 0
+    resolvedAt:
+      description: Expected resolution time for warning/error conditions which are temporary
+      type: string
+      format: date-time
+      nullable: true
+      
 ProblemPointer:
   type: object
   additionalProperties: false
