@@ -13,6 +13,8 @@ The monolithic `OSDM-online-api-v3.8.0.yml` (18,112 lines) has been split into a
 
 For consumers who need a single file: `OSDM-online-api-v3.9.0.bundled.yml` is produced by `redocly bundle` and is structurally equivalent to the v3.8 monolith.
 
-### No functional changes
+### Updated objects
 
-This version contains no API changes — only the file organization has been restructured for maintainability.
+* `BookingSearchResult`: new property `createdOn` (#1714)
+* `BookedOfferSummary`: new properties `tripSummaryRef`, `inboundTripSummaryRef` (#1715)
+* `BookingPartSummary`: new properties `createdOn`, `bookingPartCode` (#1716)
