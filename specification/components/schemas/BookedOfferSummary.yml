@@ -15,3 +15,11 @@ properties:
     items:
       $ref: ./BookingPartSummary.yml
     minItems: 1
+  tripSummaryRef:
+    type: string
+    maxLength: 32768
+    description: Reference to the id of the trip summary of the outbound trip covered by this booked offer.
+  inboundTripSummaryRef:
+    type: string
+    maxLength: 32768
+    description: Reference to the id of the trip summary of the inbound trip covered by this booked offer.
